@@ -1,0 +1,1201 @@
+/* Reset and base styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Adobe Clean', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    background: #f8f8f8;
+    overflow: hidden;
+}
+
+.app-container {
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+    box-shadow: 0 0 4px rgba(0, 0, 0, 0.25);
+}
+
+/* Header - Pixel Perfect */
+.header {
+    background: #222222;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 16px;
+    height: 56px;
+    box-sizing: border-box;
+    overflow: hidden;
+    position: relative;
+    z-index: 100;
+}
+
+.header-left {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.header-right {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: flex-end;
+    flex: 1 0 0;
+    min-width: 0;
+    overflow: hidden;
+}
+
+/* Logo */
+.logo {
+    display: flex;
+    gap: 16px;
+    align-items: center;
+}
+
+.logo-img {
+    height: 40px;
+    width: 41.481px;
+    display: block;
+    filter: brightness(0) invert(1);
+}
+
+/* File Button */
+.header-file-btn {
+    display: flex;
+    align-items: center;
+    height: 32px;
+    padding: 7px 12px 8px;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    cursor: default;
+}
+
+.header-file-btn span {
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #ffffff;
+    line-height: 1.3;
+}
+
+/* Divider */
+.header-divider {
+    width: 1px;
+    height: 20px;
+    background: #545454;
+    border: 1px solid #545454;
+    border-radius: 1px;
+    flex-shrink: 0;
+}
+
+/* Document Title */
+.header-title {
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.3;
+    white-space: nowrap;
+    margin: 0;
+}
+
+/* Cloud Status */
+.header-cloud {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 32px;
+    padding: 10px 8px;
+}
+
+.header-cloud img {
+    width: 22px;
+    height: 18px;
+    display: block;
+    filter: brightness(0) invert(1);
+}
+
+/* Header Icon Buttons */
+.header-icon-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 32px;
+    padding: 7px;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    cursor: default;
+    flex-shrink: 0;
+}
+
+.header-icon-btn img {
+    width: 18px;
+    height: 18px;
+    display: block;
+    filter: brightness(0) invert(1);
+}
+
+/* Header Icon Button Round */
+.header-icon-btn-round {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 9px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 100px;
+    cursor: default;
+    flex-shrink: 0;
+}
+
+.header-icon-btn-round img {
+    width: 22px;
+    height: 22px;
+    display: block;
+    filter: brightness(0) invert(1);
+}
+
+/* Header Secondary Button */
+.header-btn-secondary {
+    display: flex;
+    align-items: center;
+    padding: 9px 20px 11px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 20px;
+    cursor: default;
+    flex-shrink: 0;
+}
+
+.header-btn-secondary span {
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: normal;
+}
+
+/* Header Primary Button */
+.header-btn-primary {
+    display: flex;
+    align-items: center;
+    padding: 8px 20px 11px;
+    background: #5258e4;
+    border-radius: 20px;
+    cursor: default;
+    flex-shrink: 0;
+}
+
+.header-btn-primary span {
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+    color: #ffffff;
+    line-height: 1.3;
+}
+
+/* Avatar */
+.header-avatar {
+    width: 32px;
+    height: 32px;
+    border-radius: 1000px;
+    overflow: hidden;
+    mix-blend-mode: luminosity;
+    flex-shrink: 0;
+    position: relative;
+}
+
+.header-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Body Content */
+.body-content {
+    display: flex;
+    flex: 1;
+    overflow: hidden;
+}
+
+/* Sidebar Navigation */
+.sidebar-nav {
+    background: white;
+    width: 72px;
+    border-right: 2px solid #d5d5d5;
+    padding: 24px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 3;
+}
+
+.nav-items {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+}
+
+.nav-item {
+    background: transparent;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    width: 56px;
+    padding: 0;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.nav-item:hover {
+    opacity: 0.8;
+}
+
+.nav-item.active .nav-icon {
+    background: #e8e8e8;
+}
+
+.nav-icon {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.2s;
+}
+
+.nav-icon img {
+    width: 18px;
+    height: 18px;
+}
+
+.nav-item span {
+    font-size: 12px;
+    color: #222222;
+    text-align: center;
+    line-height: 1.3;
+    font-weight: 400;
+    width: 100%;
+    word-wrap: break-word;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+/* Add-ons Panel */
+.addons-panel {
+    background: white;
+    width: 320px;
+    max-width: 320px;
+    border-right: 2px solid #d5d5d5;
+    display: flex;
+    flex-direction: column;
+    overflow-x: hidden;
+    overflow-y: visible;
+    z-index: 10;
+    transition: transform 0.3s ease;
+}
+
+.addons-panel.closed {
+    transform: translateX(-100%);
+}
+
+/* Launchpad Top Nav - Pixel Perfect */
+.launchpad-top-nav {
+    height: 170px;
+    width: 320px;
+    max-width: 100%;
+    position: relative;
+    background: #ffffff;
+    flex-shrink: 0;
+    overflow: visible;
+    margin-bottom: 24px;
+}
+
+/* Main Filter Icon - SX_Filter_18_N positioned independently */
+.launchpad-filter-icon-main {
+    position: absolute;
+    top: 65.88%;
+    right: 9.69%;
+    bottom: 23.53%;
+    left: 84.69%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.launchpad-filter-icon-main:hover {
+    opacity: 0.7;
+}
+
+.launchpad-filter-icon-main img {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+/* Panel Header - Positioned at top, 64px height */
+.launchpad-header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 64px;
+    background: #ffffff;
+    padding: 16px 16px 16px 24px;
+    display: flex;
+    align-items: start;
+    justify-content: space-between;
+    gap: 56px;
+    box-sizing: border-box;
+}
+
+.launchpad-heading {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    flex: 1 0 0;
+}
+
+.launchpad-title {
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 18px;
+    font-weight: 900;
+    color: #000000;
+    line-height: 23px;
+    margin: 0;
+}
+
+.launchpad-close {
+    display: flex;
+    gap: 4px;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.launchpad-close-btn {
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    padding: 7px;
+    height: 32px;
+    width: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.launchpad-close-btn img {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+/* Pill Tabs - Positioned at 37.65% from top (64px) */
+.launchpad-tabs {
+    position: absolute;
+    top: 64px;
+    left: 24px;
+    right: 24px;
+    height: 32px;
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    justify-content: center;
+}
+
+.launchpad-tab {
+    display: flex;
+    align-items: center;
+    border-radius: 12px;
+    padding: 3px 12px 5px;
+    box-sizing: border-box;
+    cursor: pointer;
+}
+
+.launchpad-tab.active {
+    background: #e6e6e6;
+}
+
+.launchpad-tab span {
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.3;
+    color: #464646;
+}
+
+.launchpad-tab.active span {
+    color: #222222;
+}
+
+/* Search Bar - Positioned at 61.18% from top (104px) */
+.launchpad-search {
+    position: absolute;
+    top: 104px;
+    left: 7.5%;
+    right: 19.69%;
+    height: 32px;
+}
+
+.launchpad-search-field {
+    width: 100%;
+    height: 32px;
+    background: #ffffff;
+    border: 2px solid #909090;
+    border-radius: 200px;
+    box-sizing: border-box;
+    transition: border-color 0.2s ease;
+}
+
+.launchpad-search-field:focus-within {
+    border-color: #5258e4;
+}
+
+.launchpad-search-content {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    padding: 0 12px;
+    height: 100%;
+    box-sizing: border-box;
+}
+
+.launchpad-search-icon {
+    display: flex;
+    align-items: center;
+    padding-top: 1px;
+}
+
+.launchpad-search-icon img {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+.launchpad-search-input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #222222;
+    line-height: 1.3;
+    padding: 6px 0 0 0;
+}
+
+.launchpad-search-input::placeholder {
+    color: #222222;
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+}
+
+/* Filter Icon Set - Positioned at bottom (89.41% from top) */
+.launchpad-filters {
+    position: absolute;
+    bottom: 0;
+    left: 7.5%;
+    right: 7.5%;
+    top: 89.41%;
+}
+
+.launchpad-filter-icon {
+    position: absolute;
+    bottom: 0;
+    width: 18px;
+    height: 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    transition: opacity 0.2s ease;
+}
+
+.launchpad-filter-icon:hover {
+    opacity: 0.7;
+}
+
+.launchpad-filter-icon img {
+    width: 18px;
+    height: 18px;
+    display: block;
+    transition: transform 0.3s ease;
+}
+
+/* Sort icon rotation states */
+.launchpad-filter-icon.sort-asc img {
+    transform: scaleY(1);
+}
+
+.launchpad-filter-icon.sort-desc img {
+    transform: scaleY(1);
+}
+
+/* View toggle active state */
+.launchpad-filter-icon.view-active {
+    opacity: 1;
+    background: #e6e6e6;
+    border-radius: 4px;
+}
+
+/* View Toggle Icon - Custom layout */
+.launchpad-view-toggle {
+    bottom: 2.78%;
+}
+
+.view-toggle-wrapper {
+    width: 18px;
+    height: 18px;
+    position: relative;
+}
+
+.view-toggle-row {
+    position: absolute;
+    left: 0;
+    right: 0;
+    display: flex;
+    align-items: center;
+    gap: 4.78px;
+}
+
+.view-toggle-row-1 {
+    top: 0;
+    bottom: 72.22%;
+}
+
+.view-toggle-row-2 {
+    top: 34.72%;
+    bottom: 37.5%;
+}
+
+.view-toggle-row-3 {
+    top: 69.44%;
+    bottom: 2.78%;
+}
+
+.view-toggle-dot {
+    width: 2px;
+    height: 2px;
+    background: #222222;
+    border-radius: 2px;
+    flex-shrink: 0;
+}
+
+.view-toggle-bar {
+    flex: 1;
+    height: 2px;
+    background: #222222;
+    border-radius: 4px;
+}
+
+.addons-grid {
+    flex: 1;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 0 24px 16px;
+    display: grid;
+    grid-template-columns: repeat(3, 79.333px);
+    gap: 16px 17px;
+    align-content: start;
+    transition: all 0.3s ease;
+}
+
+/* List View Layout */
+.addons-grid.list-view {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.addon-card {
+    cursor: pointer;
+    transition: all 0.2s;
+    background: transparent;
+    border: 2px solid transparent;
+    width: 79.333px;
+    height: 115px;
+    position: relative;
+    padding: 0;
+}
+
+.addon-card:hover {
+    transform: translateY(-2px);
+    filter: brightness(1.05);
+}
+
+.addon-card.selected {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+/* List View Card Layout */
+.addons-grid.list-view .addon-card {
+    width: 100%;
+    height: 48px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 12px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    background: #ffffff;
+    border: 1px solid #e6e6e6;
+}
+
+.addons-grid.list-view .addon-card:hover {
+    transform: none;
+    background: #f8f8f8;
+    filter: none;
+}
+
+.addons-grid.list-view .addon-card.selected {
+    transform: none;
+    background: #f0f0f0;
+    border-color: #5258e4;
+    filter: none;
+}
+
+.addon-preview {
+    width: 100%;
+    height: 79px;
+    border-radius: 8px;
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+/* List View Preview */
+.addons-grid.list-view .addon-preview {
+    position: relative;
+    width: 60px;
+    height: 32px;
+    flex-shrink: 0;
+    border-radius: 6px;
+    top: auto;
+    left: auto;
+}
+
+.addon-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 36px;
+    font-family: 'Flow Rounded', 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 12px;
+    line-height: 1.2;
+    color: #838383;
+    text-align: center;
+    margin: 0;
+    padding-top: 4px;
+    font-weight: 400;
+}
+
+/* List View Text */
+.addons-grid.list-view .addon-text {
+    position: relative;
+    flex: 1;
+    height: auto;
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 14px;
+    line-height: 1.3;
+    color: #222222;
+    text-align: left;
+    padding: 0;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    bottom: auto;
+    left: auto;
+    right: auto;
+}
+
+/* Canvas Area */
+.canvas-area {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #f8f8f8;
+}
+
+/* Properties Bar (Top Bar) */
+.properties-bar {
+    background: #ffffff;
+    border-bottom: 1px solid #e6e6e6;
+    padding: 8px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 48px;
+    box-sizing: border-box;
+}
+
+.properties-left {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.properties-right {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+}
+
+.property-btn {
+    display: flex;
+    align-items: center;
+    height: 32px;
+    padding: 0;
+    border-radius: 6px;
+    background: transparent;
+    cursor: default;
+}
+
+.property-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    padding: 7px 0 7px 10px;
+}
+
+.property-icon img {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+.property-text {
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #222222;
+    line-height: 1.3;
+    padding: 7px 12px 8px 8px;
+    white-space: nowrap;
+}
+
+/* Background Color Swatch */
+.property-swatch {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    padding: 7px 0 7px 10px;
+}
+
+.swatch-inner {
+    width: 18px;
+    height: 18px;
+    border-radius: 6px;
+    border: 2px solid #222222;
+    box-sizing: border-box;
+}
+
+/* Zoom Picker */
+.zoom-picker {
+    display: flex;
+    align-items: center;
+    height: 32px;
+    border-radius: 6px;
+    min-width: 48px;
+}
+
+.zoom-text {
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    color: #222222;
+    line-height: 1.3;
+    padding: 6px 0 0 12px;
+}
+
+.zoom-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0 8px 0 4px;
+}
+
+.zoom-icon img {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+/* Action Icon Buttons (Right section) */
+.action-icon-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 32px;
+    padding: 0;
+    background: transparent;
+    border: 2px solid transparent;
+    border-radius: 6px;
+    cursor: default;
+}
+
+.action-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 7px;
+}
+
+.action-icon img {
+    width: 18px;
+    height: 18px;
+    display: block;
+}
+
+.canvas-wrapper {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 40px;
+    overflow: auto;
+}
+
+.canvas-container-inner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.canvas-document {
+    background: white;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    position: relative;
+    width: 560px;
+    height: 560px;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Page Title */
+.page-title {
+    display: flex;
+    gap: 2px;
+    align-items: start;
+    width: 560px;
+    height: 18px;
+    margin-bottom: 16px;
+}
+
+.page-number-title {
+    display: flex;
+    gap: 4px;
+    align-items: start;
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 14px;
+    font-weight: 700;
+    color: #222222;
+    line-height: 1.3;
+}
+
+.page-number-title span {
+    white-space: nowrap;
+}
+
+.page-name-field {
+    display: flex;
+    flex: 1 0 0;
+    flex-direction: column;
+    align-items: start;
+    min-height: 24px;
+    min-width: 36px;
+}
+
+.page-name-field span {
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    color: #8f8f8f;
+    line-height: 1.3;
+    padding-top: 1px;
+}
+
+.document-preview {
+    width: 100%;
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #ffffff;
+    overflow: hidden;
+    position: relative;
+}
+
+.canvas-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* Notification */
+.notification {
+    position: fixed;
+    bottom: 24px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: #222222;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 8px;
+    font-size: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    z-index: 1000;
+    transition: all 0.3s ease;
+}
+
+.notification.hidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateX(-50%) translateY(20px);
+}
+
+.notification.show {
+    opacity: 1;
+    transform: translateX(-50%) translateY(0);
+}
+
+/* Scrollbar styling */
+.addons-grid::-webkit-scrollbar {
+    width: 8px;
+}
+
+.addons-grid::-webkit-scrollbar-track {
+    background: #f0f0f0;
+    border-radius: 4px;
+}
+
+.addons-grid::-webkit-scrollbar-thumb {
+    background: #d5d5d5;
+    border-radius: 4px;
+}
+
+.addons-grid::-webkit-scrollbar-thumb:hover {
+    background: #b0b0b0;
+}
+
+/* Filter Dropdown */
+.filter-dropdown {
+    position: absolute;
+    top: 148px;
+    right: 9.69%;
+    width: 255px;
+    background: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0px 4px 16px 0px rgba(0, 0, 0, 0.16);
+    z-index: 9999;
+    transition: opacity 0.2s ease, transform 0.2s ease;
+}
+
+.filter-dropdown.hidden {
+    opacity: 0;
+    pointer-events: none;
+    transform: translateY(-10px);
+}
+
+.filter-dropdown-content {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* Filter Header */
+.filter-header {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+}
+
+.filter-header-content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.filter-title {
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+    line-height: 1.3;
+    color: #292929;
+    margin: 0;
+}
+
+.filter-divider {
+    width: 100%;
+    height: 1px;
+    background: #e1e1e1;
+    border-radius: 8px;
+}
+
+/* Filter Section */
+.filter-section {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.filter-section-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    cursor: pointer;
+    padding: 0;
+    background: transparent;
+    border: none;
+    min-height: 32px;
+}
+
+.filter-section-header:hover {
+    opacity: 0.8;
+}
+
+.filter-section-title {
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #292929;
+    margin: 0;
+}
+
+.filter-chevron {
+    width: 32px;
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.3s ease;
+}
+
+.filter-section-header.collapsed .filter-chevron {
+    transform: rotate(-180deg);
+}
+
+/* Filter Section Content */
+.filter-section-content {
+    display: flex;
+    flex-direction: column;
+    max-height: 500px;
+    overflow: hidden;
+    transition: max-height 0.3s ease, opacity 0.3s ease;
+}
+
+.filter-section-content.collapsed {
+    max-height: 0;
+    opacity: 0;
+}
+
+/* Filter Option */
+.filter-option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    height: 32px;
+    min-height: 32px;
+    padding: 0;
+}
+
+/* Custom Checkbox Styling */
+.filter-checkbox {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 16px;
+    height: 16px;
+    border: 2px solid #222222;
+    border-radius: 4px;
+    cursor: pointer;
+    position: relative;
+    flex-shrink: 0;
+    transition: all 0.2s ease;
+}
+
+.filter-checkbox:hover {
+    border-color: #5258e4;
+}
+
+.filter-checkbox:checked {
+    background-color: #222222;
+    border-color: #222222;
+}
+
+.filter-checkbox:checked::after {
+    content: '';
+    position: absolute;
+    left: 3px;
+    top: 0px;
+    width: 4px;
+    height: 8px;
+    border: solid #ffffff;
+    border-width: 0 2px 2px 0;
+    transform: rotate(45deg);
+}
+
+/* Filter Label */
+.filter-label {
+    font-family: 'Adobe Clean', -apple-system, sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.3;
+    color: #222222;
+    cursor: pointer;
+    user-select: none;
+    padding-top: 6px;
+    padding-bottom: 8px;
+}
+
+.filter-label:hover {
+    opacity: 0.8;
+}
+
+/* Responsive adjustments */
+@media (max-width: 1200px) {
+    .addons-panel {
+        width: 280px;
+    }
+    
+    .canvas-document {
+        width: 500px;
+        min-height: 667px;
+    }
+    
+    .patio-title {
+        font-size: 60px;
+    }
+    
+    .party-script {
+        font-size: 80px;
+    }
+}
+

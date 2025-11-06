@@ -1,0 +1,5 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame">
+<path id="iconFill" fill-rule="evenodd" clip-rule="evenodd" d="M15 1H3C1.89746 1 1 1.89746 1 3V4C1 4.55273 1.44727 5 2 5C2.55273 5 3 4.55273 3 4V3H8V15H7C6.44727 15 6 15.4473 6 16C6 16.5527 6.44727 17 7 17H11C11.5527 17 12 16.5527 12 16C12 15.4473 11.5527 15 11 15H10V3H15V4C15 4.55273 15.4473 5 16 5C16.5527 5 17 4.55273 17 4V3C17 1.89746 16.1025 1 15 1Z" fill="var(--fill-0, #292929)"/>
+</g>
+</svg>

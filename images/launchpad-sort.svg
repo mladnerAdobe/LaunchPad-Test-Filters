@@ -1,0 +1,8 @@
+<svg preserveAspectRatio="none" width="100%" height="100%" overflow="visible" style="display: block;" viewBox="0 0 18 18" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Frame">
+<path id="iconFill" fill-rule="evenodd" clip-rule="evenodd" d="M10 4H1C0.44727 4 0 3.55273 0 3C0 2.44727 0.44727 2 1 2H10C10.5527 2 11 2.44727 11 3C11 3.55273 10.5527 4 10 4Z" fill="var(--fill-0, #292929)"/>
+<path id="iconFill_2" fill-rule="evenodd" clip-rule="evenodd" d="M8 10H1C0.44727 10 0 9.55273 0 9C0 8.44727 0.44727 8 1 8H8C8.55273 8 9 8.44727 9 9C9 9.55273 8.55273 10 8 10Z" fill="var(--fill-0, #292929)"/>
+<path id="iconFill_3" fill-rule="evenodd" clip-rule="evenodd" d="M6 16H1C0.44727 16 0 15.5527 0 15C0 14.4473 0.44727 14 1 14H6C6.55273 14 7 14.4473 7 15C7 15.5527 6.55273 16 6 16Z" fill="var(--fill-0, #292929)"/>
+<path id="iconFill_4" fill-rule="evenodd" clip-rule="evenodd" d="M17.707 13.293C17.3164 12.9023 16.6836 12.9023 16.293 13.293L15 14.5859V2C15 1.44727 14.5527 1 14 1C13.4473 1 13 1.44727 13 2V14.5859L11.707 13.293C11.3164 12.9023 10.6836 12.9023 10.293 13.293C9.90235 13.6836 9.90235 14.3164 10.293 14.707L13.293 17.707C13.4883 17.9023 13.7441 18 14 18C14.2559 18 14.5117 17.9023 14.707 17.707L17.707 14.707C18.0976 14.3164 18.0976 13.6836 17.707 13.293Z" fill="var(--fill-0, #292929)"/>
+</g>
+</svg>

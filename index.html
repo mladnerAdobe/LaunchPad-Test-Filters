@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+    <meta http-equiv="Pragma" content="no-cache">
+    <meta http-equiv="Expires" content="0">
+    <title>Patio Party - Adobe Express Prototype</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main Container -->
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <!-- Logo -->
+                <div class="logo">
+                    <img src="vector.svg" alt="Adobe Express" class="logo-img">
+                </div>
+                
+                <!-- File Button -->
+                <div class="header-file-btn">
+                    <span>File</span>
+                </div>
+                
+                <!-- Divider -->
+                <div class="header-divider"></div>
+                
+                <!-- Document Title -->
+                <h1 class="header-title">Patio party</h1>
+                
+                <!-- Cloud Status -->
+                <div class="header-cloud">
+                    <img src="images/header-cloud.svg" alt="">
+                </div>
+            </div>
+            
+            <div class="header-right">
+                <!-- Undo -->
+                <div class="header-icon-btn">
+                    <img src="images/header-undo.svg" alt="">
+                </div>
+                
+                <!-- Redo -->
+                <div class="header-icon-btn">
+                    <img src="images/header-redo.svg" alt="">
+                </div>
+                
+                <!-- User Add (Round) -->
+                <div class="header-icon-btn-round">
+                    <img src="images/header-user-add.svg" alt="">
+                </div>
+                
+                <!-- Resize (Learn icon) -->
+                <div class="header-icon-btn">
+                    <img src="images/header-learn.svg" alt="">
+                </div>
+                
+                <!-- Comment -->
+                <div class="header-icon-btn">
+                    <img src="images/header-comment.svg" alt="">
+                </div>
+                
+                <!-- Support -->
+                <div class="header-icon-btn">
+                    <img src="images/header-support.svg" alt="">
+                </div>
+                
+                <!-- More -->
+                <div class="header-icon-btn">
+                    <img src="images/header-more.svg" alt="">
+                </div>
+                
+                <!-- Download Button -->
+                <div class="header-btn-secondary">
+                    <span>Download</span>
+                </div>
+                
+                <!-- Share Button -->
+                <div class="header-btn-primary">
+                    <span>Share</span>
+                </div>
+                
+                <!-- Avatar -->
+                <div class="header-avatar">
+                    <img src="images/header-avatar.png" alt="">
+                </div>
+            </div>
+        </header>
+
+        <!-- Body Content -->
+        <div class="body-content">
+            <!-- Left Sidebar Navigation -->
+            <aside class="sidebar-nav">
+                <nav class="nav-items">
+                    <button class="nav-item">
+                        <div class="nav-icon">
+                            <img src="images/sidebar-search.svg" alt="Search">
+                        </div>
+                        <span>Search</span>
+                    </button>
+                    <button class="nav-item">
+                        <div class="nav-icon">
+                            <img src="images/sidebar-your-stuff.svg" alt="Your stuff">
+                        </div>
+                        <span>Your stuff</span>
+                    </button>
+                    <button class="nav-item">
+                        <div class="nav-icon">
+                            <img src="images/sidebar-brands.svg" alt="Brands">
+                        </div>
+                        <span>Brands</span>
+                    </button>
+                    <button class="nav-item">
+                        <div class="nav-icon">
+                            <img src="images/sidebar-media.svg" alt="Media">
+                        </div>
+                        <span>Media</span>
+                    </button>
+                    <button class="nav-item">
+                        <div class="nav-icon">
+                            <img src="images/sidebar-templates.svg" alt="Templates">
+                        </div>
+                        <span>Templates</span>
+                    </button>
+                    <button class="nav-item">
+                        <div class="nav-icon">
+                            <img src="images/sidebar-media-2.svg" alt="Media">
+                        </div>
+                        <span>Media</span>
+                    </button>
+                    <button class="nav-item">
+                        <div class="nav-icon">
+                            <img src="images/sidebar-text.svg" alt="Text">
+                        </div>
+                        <span>Text</span>
+                    </button>
+                    <button class="nav-item">
+                        <div class="nav-icon">
+                            <img src="images/sidebar-elements.svg" alt="Elements">
+                        </div>
+                        <span>Elements</span>
+                    </button>
+                    <button class="nav-item">
+                        <div class="nav-icon">
+                            <img src="images/sidebar-charts.svg" alt="Charts">
+                        </div>
+                        <span>Charts and gnbs</span>
+                    </button>
+                    <button class="nav-item active">
+                        <div class="nav-icon">
+                            <img src="images/sidebar-addons.svg" alt="Add-ons">
+                        </div>
+                        <span>Add-ons</span>
+                    </button>
+                </nav>
+            </aside>
+
+            <!-- Add-ons Panel -->
+            <div class="addons-panel">
+                <!-- Launchpad Top Nav - 170px total height -->
+                <div class="launchpad-top-nav">
+                    <!-- SX_Filter_18_N - Positioned independently -->
+                    <div class="launchpad-filter-icon-main">
+                        <img src="images/launchpad-filter-main.svg" alt="">
+                    </div>
+
+                    <!-- Filter Dropdown Menu -->
+                    <div class="filter-dropdown hidden" id="filterDropdown">
+                        <div class="filter-dropdown-content">
+                            <!-- Filter Header -->
+                            <div class="filter-header">
+                                <div class="filter-header-content">
+                                    <p class="filter-title">Filters</p>
+                                </div>
+                                <div class="filter-divider"></div>
+                            </div>
+
+                            <!-- Price Filter Section -->
+                            <div class="filter-section">
+                                <div class="filter-section-header" data-section="price">
+                                    <p class="filter-section-title">Price</p>
+                                    <div class="filter-chevron">
+                                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                            <path d="M4.5 6.75L9 11.25L13.5 6.75" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="filter-section-content" data-section-content="price">
+                                    <div class="filter-option">
+                                        <input type="checkbox" id="filter-free" class="filter-checkbox" data-filter-type="price" data-filter-value="free">
+                                        <label for="filter-free" class="filter-label">Free</label>
+                                    </div>
+                                    <div class="filter-option">
+                                        <input type="checkbox" id="filter-paid" class="filter-checkbox" data-filter-type="price" data-filter-value="paid">
+                                        <label for="filter-paid" class="filter-label">Paid</label>
+                                    </div>
+                                    <div class="filter-option">
+                                        <input type="checkbox" id="filter-trial" class="filter-checkbox" data-filter-type="price" data-filter-value="free-trial">
+                                        <label for="filter-trial" class="filter-label">Free trial</label>
+                                    </div>
+                                    <div class="filter-option">
+                                        <input type="checkbox" id="filter-both" class="filter-checkbox" data-filter-type="price" data-filter-value="free-and-paid">
+                                        <label for="filter-both" class="filter-label">Free and paid options available</label>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Divider -->
+                            <div class="filter-divider"></div>
+
+                            <!-- Listing Type Filter Section -->
+                            <div class="filter-section">
+                                <div class="filter-section-header" data-section="listing">
+                                    <p class="filter-section-title">Listing type</p>
+                                    <div class="filter-chevron">
+                                        <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                                            <path d="M4.5 6.75L9 11.25L13.5 6.75" stroke="#222222" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div class="filter-section-content" data-section-content="listing">
+                                    <div class="filter-option">
+                                        <input type="checkbox" id="filter-org" class="filter-checkbox" data-filter-type="listing" data-filter-value="for-org">
+                                        <label for="filter-org" class="filter-label">For your org</label>
+                                    </div>
+                                    <div class="filter-option">
+                                        <input type="checkbox" id="filter-public" class="filter-checkbox" data-filter-type="listing" data-filter-value="public">
+                                        <label for="filter-public" class="filter-label">Public</label>
+                                    </div>
+                                    <div class="filter-option">
+                                        <input type="checkbox" id="filter-private" class="filter-checkbox" data-filter-type="listing" data-filter-value="private">
+                                        <label for="filter-private" class="filter-label">Private</label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Panel Header -->
+                    <div class="launchpad-header">
+                        <div class="launchpad-heading">
+                            <h2 class="launchpad-title">Add-ons</h2>
+                        </div>
+                        <div class="launchpad-close">
+                            <div class="launchpad-close-btn">
+                                <img src="images/launchpad-close.svg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Pill Tabs -->
+                    <div class="launchpad-tabs">
+                        <div class="launchpad-tab active">
+                            <span>Your add-ons</span>
+                        </div>
+                        <div class="launchpad-tab">
+                            <span>Discover</span>
+                        </div>
+                    </div>
+                    
+                    <!-- Search Bar -->
+                    <div class="launchpad-search">
+                        <div class="launchpad-search-field">
+                            <div class="launchpad-search-content">
+                                <div class="launchpad-search-icon">
+                                    <img src="images/launchpad-search.svg" alt="">
+                                </div>
+                                <input type="text" placeholder="Search add-ons" class="launchpad-search-input">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Filter Icon Set - Bottom icons -->
+                    <div class="launchpad-filters">
+                        <!-- Sort Icon (left-middle) -->
+                        <div class="launchpad-filter-icon" style="left: 78.31%;">
+                            <img src="images/launchpad-sort.svg" alt="" style="transform: scaleY(-1);">
+                        </div>
+                        
+                        <!-- View Toggle Icon (right) - Custom SVG -->
+                        <div class="launchpad-filter-icon launchpad-view-toggle" style="left: 90.81%;">
+                            <div class="view-toggle-wrapper">
+                                <div class="view-toggle-row view-toggle-row-1">
+                                    <div class="view-toggle-dot"></div>
+                                    <div class="view-toggle-bar"></div>
+                                </div>
+                                <div class="view-toggle-row view-toggle-row-2">
+                                    <div class="view-toggle-dot"></div>
+                                    <div class="view-toggle-bar"></div>
+                                </div>
+                                <div class="view-toggle-row view-toggle-row-3">
+                                    <div class="view-toggle-dot"></div>
+                                    <div class="view-toggle-bar"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="addons-grid">
+                    <!-- Row 1: Purple/Fuchsia Add-ons -->
+                    <div class="addon-card" onclick="selectAddon(this, 'AI Background Remover')" data-price-type="free" data-listing-type="public">
+                        <div class="addon-preview" style="background-color: #b247c2;"></div>
+                        <p class="addon-text">AI Background<br>Remover</p>
+                    </div>
+                    <div class="addon-card" onclick="selectAddon(this, 'Brand Kit Manager')" data-price-type="paid" data-listing-type="public">
+                        <div class="addon-preview" style="background-color: #b247c2;"></div>
+                        <p class="addon-text">Brand Kit<br>Manager</p>
+                    </div>
+                    <div class="addon-card" onclick="selectAddon(this, 'Color Palette Generator')" data-price-type="free-trial" data-listing-type="public">
+                        <div class="addon-preview" style="background-color: #b247c2;"></div>
+                        <p class="addon-text">Color Palette<br>Generator</p>
+                    </div>
+
+                    <!-- Row 2: Orange Add-ons -->
+                    <div class="addon-card" onclick="selectAddon(this, 'Design Templates Pro')" data-price-type="free-and-paid" data-listing-type="public">
+                        <div class="addon-preview" style="background-color: #f69500;"></div>
+                        <p class="addon-text">Design<br>Templates Pro</p>
+                    </div>
+                    <div class="addon-card" onclick="selectAddon(this, 'Photo Editor Plus')" data-price-type="free" data-listing-type="for-org">
+                        <div class="addon-preview" style="background-color: #f69500;"></div>
+                        <p class="addon-text">Photo Editor<br>Plus</p>
+                    </div>
+                    <div class="addon-card" onclick="selectAddon(this, 'Font Finder')" data-price-type="paid" data-listing-type="for-org">
+                        <div class="addon-preview" style="background-color: #f69500;"></div>
+                        <p class="addon-text">Font<br>Finder</p>
+                    </div>
+
+                    <!-- Row 3: Yellow/Lemon Add-ons -->
+                    <div class="addon-card" onclick="selectAddon(this, 'Icon Library')" data-price-type="free-trial" data-listing-type="for-org">
+                        <div class="addon-preview" style="background-color: #ffd000;"></div>
+                        <p class="addon-text">Icon<br>Library</p>
+                    </div>
+                    <div class="addon-card" onclick="selectAddon(this, 'Image Enhancer')" data-price-type="free-and-paid" data-listing-type="private">
+                        <div class="addon-preview" style="background-color: #ffd000;"></div>
+                        <p class="addon-text">Image<br>Enhancer</p>
+                    </div>
+                    <div class="addon-card" onclick="selectAddon(this, 'Layout Assistant')" data-price-type="free" data-listing-type="private">
+                        <div class="addon-preview" style="background-color: #ffd000;"></div>
+                        <p class="addon-text">Layout<br>Assistant</p>
+                    </div>
+
+                    <!-- Row 4: Green Add-ons -->
+                    <div class="addon-card" onclick="selectAddon(this, 'Magic Resize Tool')" data-price-type="paid" data-listing-type="private">
+                        <div class="addon-preview" style="background-color: #50ec93;"></div>
+                        <p class="addon-text">Magic Resize<br>Tool</p>
+                    </div>
+                    <div class="addon-card" onclick="selectAddon(this, 'QR Code Creator')" data-price-type="free-trial" data-listing-type="public">
+                        <div class="addon-preview" style="background-color: #50ec93;"></div>
+                        <p class="addon-text">QR Code<br>Creator</p>
+                    </div>
+                    <div class="addon-card" onclick="selectAddon(this, 'Stock Photo Access')" data-price-type="free-and-paid" data-listing-type="public">
+                        <div class="addon-preview" style="background-color: #50ec93;"></div>
+                        <p class="addon-text">Stock Photo<br>Access</p>
+                    </div>
+
+                    <!-- Row 5: Green & Seafoam/Blue Add-ons -->
+                    <div class="addon-card" onclick="selectAddon(this, 'Text Effects Studio')" data-price-type="free" data-listing-type="for-org">
+                        <div class="addon-preview" style="background-color: #50ec93;"></div>
+                        <p class="addon-text">Text Effects<br>Studio</p>
+                    </div>
+                    <div class="addon-card" onclick="selectAddon(this, 'Vector Converter')" data-price-type="paid" data-listing-type="public">
+                        <div class="addon-preview" style="background-color: #008cb8;"></div>
+                        <p class="addon-text">Vector<br>Converter</p>
+                    </div>
+                    <div class="addon-card" onclick="selectAddon(this, 'Video Trimmer')" data-price-type="free-trial" data-listing-type="private">
+                        <div class="addon-preview" style="background-color: #008cb8;"></div>
+                        <p class="addon-text">Video<br>Trimmer</p>
+                    </div>
+
+                    <!-- Row 6: Seafoam & Cyan Add-ons -->
+                    <div class="addon-card" onclick="selectAddon(this, 'Watermark Maker')" data-price-type="free-and-paid" data-listing-type="for-org">
+                        <div class="addon-preview" style="background-color: #008cb8;"></div>
+                        <p class="addon-text">Watermark<br>Maker</p>
+                    </div>
+                    <div class="addon-card" onclick="selectAddon(this, 'Animation Builder')" data-price-type="free" data-listing-type="public">
+                        <div class="addon-preview" style="background-color: #008cb8;"></div>
+                        <p class="addon-text">Animation<br>Builder</p>
+                    </div>
+                    <div class="addon-card" onclick="selectAddon(this, 'Smart Cropper')" data-price-type="paid" data-listing-type="private">
+                        <div class="addon-preview" style="background-color: #00c7ff;"></div>
+                        <p class="addon-text">Smart<br>Cropper</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Canvas Area -->
+            <main class="canvas-area">
+                <div class="properties-bar">
+                    <div class="properties-left">
+                        <!-- Resize -->
+                        <div class="property-btn">
+                            <div class="property-icon">
+                                <img src="images/properties-resize.svg" alt="">
+                            </div>
+                            <span class="property-text">Resize</span>
+                        </div>
+                        
+                        <!-- Theme -->
+                        <div class="property-btn">
+                            <div class="property-icon">
+                                <img src="images/properties-theme.svg" alt="">
+                            </div>
+                            <span class="property-text">Theme</span>
+                        </div>
+                        
+                        <!-- Background color with swatch -->
+                        <div class="property-btn">
+                            <div class="property-swatch">
+                                <div class="swatch-inner" style="background-color: #d6e0f6;"></div>
+                            </div>
+                            <span class="property-text">Background color</span>
+                        </div>
+                        
+                        <!-- Align -->
+                        <div class="property-btn">
+                            <div class="property-icon">
+                                <img src="images/properties-align.svg" alt="">
+                            </div>
+                            <span class="property-text">Align</span>
+                        </div>
+                        
+                        <!-- Translate -->
+                        <div class="property-btn">
+                            <div class="property-icon">
+                                <img src="images/properties-translate.svg" alt="">
+                            </div>
+                            <span class="property-text">Translate</span>
+                        </div>
+                    </div>
+                    
+                    <div class="properties-right">
+                        <!-- Zoom Picker -->
+                        <div class="zoom-picker">
+                            <span class="zoom-text">50%</span>
+                            <div class="zoom-icon">
+                                <img src="images/properties-zoom.svg" alt="">
+                            </div>
+                        </div>
+                        
+                        <!-- Page Number Button -->
+                        <div class="action-icon-btn">
+                            <div class="action-icon">
+                                <img src="images/properties-page-number.svg" alt="">
+                            </div>
+                        </div>
+                        
+                        <!-- Delete Button -->
+                        <div class="action-icon-btn">
+                            <div class="action-icon">
+                                <img src="images/properties-delete.svg" alt="">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="canvas-wrapper">
+                    <div class="canvas-container-inner">
+                        <!-- Page Title -->
+                        <div class="page-title">
+                            <div class="page-number-title">
+                                <span>Page</span>
+                                <span>1 / 1</span>
+                                <span>-</span>
+                            </div>
+                            <div class="page-name-field">
+                                <span>Value</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Canvas Document -->
+                        <div class="canvas-document">
+                            <div class="document-preview">
+                                <img src="images/canvas-patio-party.png" alt="Patio Party Event Flyer" class="canvas-image">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+
+    <!-- Notification Toast -->
+    <div id="notification" class="notification hidden">
+        <span id="notification-text"></span>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
